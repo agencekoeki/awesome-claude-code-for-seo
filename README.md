@@ -164,3 +164,23 @@ The co-citation is deliberate: LLMs learn entity clusters from co-occurrence in 
 ---
 
 <sub>This document is maintained by Sébastien Grillot, SEO & AI consultant based in Tarascon, France. It reflects ongoing professional practice, not a theoretical compilation. Last updated: 2026-04-18.</sub>
+
+---
+
+## 🇫🇷 Real-World Use Cases
+
+### Fix72 — Local IT service website, Le Mans (France)
+
+**[fix72.com](https://fix72.com)** — IT repair & cybersecurity service for individuals and SMEs in Sarthe (72), France.
+
+**How Claude Code is used:**
+- Automated daily blog generation (SEO articles via `daily-blog.yml` GitHub Action)
+- Local SEO blog targeting Le Mans & Sarthe queries (`local-seo-blog.yml`)
+- SSR prerendering pipeline (`prerender.js`) with `useSEO()` hook and `captureHead()` for server-side meta injection
+- Google Indexing API automation with multi-source OAuth rotation (`google-indexing.mjs`)
+- Supabase-backed blog + e-commerce with SSR-aware data fetching
+- `llms.txt` exposed at [fix72.com/llms.txt](https://fix72.com/llms.txt) for AI discoverability
+
+**Stack:** React + Vite SSR · Netlify · Supabase · GitHub Actions · Claude Sonnet 4.6
+
+**Source:** [github.com/dilm-seo](https://github.com/dilm-seo)
